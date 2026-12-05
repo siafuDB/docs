@@ -1,6 +1,6 @@
 ---
 title: "Introduction"
-description: "SiafuDB — the embedded graph database for device, edge, and Web3. The memory layer of a nervous-system computing model."
+description: "SiafuDB — the embedded graph database for device, edge, and post-quantum distributed networks. The memory layer of a nervous-system computing model."
 ---
 
 SiafuDB is an embedded, graph-native database. It has the same shape as SQLite: open a database, execute queries, get results. Everything is a graph underneath, so relationships are first-class and context is traversable.
@@ -12,14 +12,18 @@ SiafuDB is an embedded, graph-native database. It has the same shape as SQLite: 
   what works today and what is design direction.
 </Note>
 
-The goal is a database for the device, the edge, and Web3 pods, with data that syncs through the Graph Sync Protocol and privacy transformations on the way out. Today, sync covers one case: the devices of one person. Transformations are not built.
+**Building for a world beyond Web3.** The goal is a database for devices, edge runtimes and post-quantum distributed networks, with data that syncs through the Graph Sync Protocol and privacy transformations on the way out. Today, sync covers one case: the devices of one person. Transformations are not built.
+
+## Sovereign data and distributed research
+
+SiafuDB is a Bundu Foundation research project grounded in Ubuntu. [Cell](https://github.com/siafuDB/cell) defines portable entity-centric sovereign data; SiafuDB is a candidate persistence and graph-query engine. [GSP](https://github.com/siafuDB/siafudb-gsp) is a separate protocol repository for durable synchronisation. Honeycomb is the distributed network under development. OpenNTL explores adaptive signal transport. Rust 1.100+ is the shared target baseline. Post-quantum protection is a design requirement, not a claim that every released configuration is qualified. Cell integration is not yet released.
 
 ## The nervous system
 
-This is the long-term vision. SiafuDB, the Graph Sync Protocol, and [NTL](https://ntl.nyuchi.com) are meant to form one computing model:
+This is the long-term vision. SiafuDB, the Graph Sync Protocol, and [NTL](https://openntl.org) are meant to form one computing model:
 
 - **AI is the brain.** Reasons, decides, learns.
-- **SiafuDB is the memory.** Holds context on every device, at every edge, in every pod.
+- **SiafuDB is the memory.** Holds context on every device, at every edge, across sovereign cells.
 - **NTL is the nervous system.** Carries signals between nodes through a neural transport layer that learns as it routes.
 
 In that model, the Graph Sync Protocol keeps memory coherent across the body, and its training loop lives inside NTL. NTL is a separate project. SiafuDB does not connect to it today.
