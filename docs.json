@@ -16,6 +16,10 @@
   "navbar": {
     "links": [
       {
+        "label": "Living Laboratory",
+        "href": "https://lab.bundu.org"
+      },
+      {
         "label": "GitHub",
         "href": "https://github.com/nyuchi/siafudb"
       },
