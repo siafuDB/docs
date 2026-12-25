@@ -1,0 +1,35 @@
+---
+title: "OpenNTL protocol"
+description: "Find the independent Neural Transfer Layer specification and its relationship to the SiafuDB project."
+---
+
+The Neural Transfer Layer (OpenNTL) is a signal-based transport protocol with signed signals, weighted synapses and adaptive routing. It is a separate component of the SiafuDB project, alongside the graph engine, Cell and the Graph Sync Protocol.
+
+The protocol and its reference implementation are independently versioned. This page is an orientation and link index, not a duplicate or replacement for the normative specification.
+
+## Canonical protocol specification
+
+- Specification version at the indexed source: `beta_0.0.0`.
+- [Canonical source at commit 548ee703c8675137c52dd01bf52fcf150c3719c5](https://github.com/siafuDB/ntl/tree/548ee703c8675137c52dd01bf52fcf150c3719c5/docs/spec).
+- [Current specification source](https://github.com/siafuDB/ntl/tree/main/docs/spec) and [published specification overview](https://openntl.org/spec/overview).
+
+The published OpenNTL routes remain available independently during documentation consolidation. The links below point to the existing normative pages; changes to requirements belong in the canonical source repository.
+
+- [Signal format](https://openntl.org/spec/signal-format)
+- [Synapse lifecycle](https://openntl.org/spec/synapse-lifecycle)
+- [Propagation rules](https://openntl.org/spec/propagation-rules)
+- [Activation model](https://openntl.org/spec/activation-model)
+- [Learning model](https://openntl.org/spec/learning-model)
+- [Delivery semantics](https://openntl.org/spec/delivery-semantics)
+- [Adapter contract](https://openntl.org/spec/adapter-contract)
+- [Storage interface](https://openntl.org/spec/storage-interface)
+- [Cryptographic interface](https://openntl.org/spec/crypto-interface)
+- [Threat model](https://openntl.org/spec/threat-model)
+
+## SiafuDB integration
+
+The graph engine retains its own storage and query semantics. The graph sync protocol retains its own replication semantics. OpenNTL is the research transport for adaptive signal transfer; the [GSPN design](/sync/gspn) and [integration guide](/guides/ntl-integration) describe the intended relationship.
+
+OpenNTL is in beta and the integrated transport is research, not a released production GSPN service. The [Bundu Living Laboratory](https://lab.bundu.org) records experiments and their limitations. Do not infer verified device/cloud convergence, production authentication or independent implementation interoperability from a reference implementation test.
+
+Contribute protocol changes or report specification defects in [the OpenNTL repository](https://github.com/siafuDB/ntl).
