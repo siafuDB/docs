@@ -92,6 +92,15 @@
         ]
       },
       {
+        "tab": "OpenNTL",
+        "groups": [
+          {
+            "group": "Neural Transfer Layer",
+            "pages": ["ntl/spec/overview"]
+          }
+        ]
+      },
+      {
         "tab": "API Reference",
         "groups": [
           {
