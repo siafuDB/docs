@@ -1,7 +1,7 @@
 # SiafuDB Docs
 
 > The Mintlify documentation site for SiafuDB — the embedded graph database
-> for device, edge, and Web3.
+> for devices, browsers, and the edge.
 
 [![Lint](https://github.com/siafuDB/docs/actions/workflows/lint.yml/badge.svg)](https://github.com/siafuDB/docs/actions/workflows/lint.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -27,7 +27,7 @@ crates, the sync protocol implementation, the build — lives in
 | AI Agents           | The brain — reason, decide, learn            | Application layer                                                                              |
 | SiafuDB             | The memory — hold context everywhere         | [`siafuDB/siafudb`](https://github.com/siafuDB/siafudb)                                        |
 | Graph Sync Protocol | Memory coherence — keep fragments consistent | [`siafuDB/siafudb`](https://github.com/siafuDB/siafudb) (in `siafudb-sync`, coupled to the DB) |
-| NTL                 | The nervous system — neural signal transfer  | [`openNTL/ntl`](https://github.com/openNTL/ntl) (separate org)                                 |
+| NTL                 | The nervous system — neural signal transfer  | [`siafuDB/ntl`](https://github.com/siafuDB/ntl)                                                |
 
 This site documents SiafuDB and the Graph Sync Protocol. NTL has its own repo
 and its own docs at [openntl.org](https://openntl.org) (`http://localhost:11200`
